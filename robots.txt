@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahoneymoney2027.github.io/little-arrow-services/sitemap.xml
